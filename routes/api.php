@@ -13,6 +13,9 @@ Route::get('/user', function (Request $request) {
 // login api
 Route::post('/login', [App\Http\Controllers\Api\AuthController::class, 'login']);
 
+// logout api
+Route::post('/logout', [App\Http\Controllers\Api\AuthController::class, 'logout'])->middleware('auth:sanctum');
+
 // product api
 Route::apiResource('/products', App\Http\Controllers\Api\ProductController::class)->middleware('auth:sanctum');
 

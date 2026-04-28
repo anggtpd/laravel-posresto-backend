@@ -46,4 +46,15 @@ class AuthController extends Controller
         ], 200);
 
     }
+
+    // logout api
+    public function logout(Request $request)
+    {
+        $request->user()->currentAccessToken()->delete();
+
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Logout successful.'
+        ], 200);
+    }
 }

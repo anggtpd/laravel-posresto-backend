@@ -21,7 +21,7 @@ class CategoryFactory extends Factory
         return [
             'name' => $this->faker->word(),
             'description' => $this->faker->sentence(),
-            'image' => $this->faker->imageUrl(640, 480, 'foods', true),
+            // 'image' => $this->faker->imageUrl(640, 480, 'foods', true),
         ];
     }
 }

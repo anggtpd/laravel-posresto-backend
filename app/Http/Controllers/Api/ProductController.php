@@ -11,7 +11,12 @@ class ProductController extends Controller
     // index api
     public function index()
     {
-        $products = Product::paginate(10);
+        // get all products
+        $products = Product::all();
+
+        // load category
+        $products->load('category');
+
         return response()->json([
             'status' => 'success',
             'data' => $products

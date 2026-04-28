@@ -37,15 +37,15 @@ class CategoryController extends Controller
         $category = Category::create($validated);
 
         // upload image
-        if ($request->hasFile('image')) {
-            $filename = $category->id . '.' . $request->file('image')->getClientOriginalExtension();
+        // if ($request->hasFile('image')) {
+        //     $filename = $category->id . '.' . $request->file('image')->getClientOriginalExtension();
 
-            $request->file('image')->storeAs('categories', $filename, 'public');
+        //     $request->file('image')->storeAs('categories', $filename, 'public');
 
-            $category->update([
-                'image' => 'categories/' . $filename
-            ]);
-        }
+        //     $category->update([
+        //         'image' => 'categories/' . $filename
+        //     ]);
+        // }
 
         return redirect()
             ->route('category.index')

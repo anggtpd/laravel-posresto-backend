@@ -43,11 +43,11 @@
                         </div>
 
                         {{-- IMAGE --}}
-                        <div class="form-group">
-                            <label>Image</label>
+                        {{-- <div class="form-group">
+                            <label>Image</label> --}}
 
                             {{-- preview --}}
-                            @if ($category->image)
+                            {{-- @if ($category->image)
                                 <div class="mb-2">
                                     <img src="{{ asset('storage/' . $category->image) }}"
                                         alt="category image"
@@ -64,7 +64,7 @@
                             @error('image')
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
-                        </div>
+                        </div> --}}
 
 
                     </div>
